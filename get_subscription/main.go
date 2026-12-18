@@ -1,3 +1,4 @@
+// Command get_subscription downloads and decodes VPN subscription profiles.
 package main
 
 import (

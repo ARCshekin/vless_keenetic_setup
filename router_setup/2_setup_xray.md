@@ -1,4 +1,4 @@
-# All libraries and modules setup
+# XRay setup
 ## Step 0: establish ssh-connection
 Authorize:
 ```
