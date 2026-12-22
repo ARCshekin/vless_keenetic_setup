@@ -2,3 +2,5 @@
 vpn-configs.txt
 xray-config.json
 /dist/
+*.har
+/youtube-domains.json
